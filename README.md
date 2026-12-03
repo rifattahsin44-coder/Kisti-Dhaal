@@ -59,7 +59,7 @@ Financial cohort dates are fictional December 2026 examples, separate from the c
 
 ## AI tools used
 
-- **Lovable** — UI generation and frontend implementation.
+- **OpenAI Codex** for frontend refinement and verification.
 
 ### Other tools
 
