@@ -1024,3 +1024,32 @@ body {
     text-wrap: pretty;
   }
 }
+.portfolio-pin {
+  cursor: pointer;
+}
+.portfolio-pin .portfolio-ring {
+  opacity: 0;
+}
+.portfolio-pin[aria-pressed="true"] .portfolio-ring {
+  animation: portfolio-pulse 2s ease-in-out infinite;
+  opacity: 1;
+}
+.portfolio-pin:focus-visible .portfolio-ring {
+  opacity: 1;
+  stroke-width: 3;
+}
+@keyframes portfolio-pulse {
+  50% {
+    stroke-opacity: 0.45;
+  }
+}
+
+.portfolio-page :is(.portfolio-pin, button, a) {
+  touch-action: manipulation;
+}
+.portfolio-page :is(button, a) {
+  min-height: 44px;
+}
+.portfolio-page .bn {
+  line-height: 1.75;
+}
