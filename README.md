@@ -1,5 +1,5 @@
 # KistiDhal · কিস্তিঢাল
-
+**Live Demo:** https://kisti-dhaal.netlify.app/
 A Bangla-first agricultural-finance prototype that helps microfinance institutions visualize area-level climate exposure and explore harvest-aligned repayment support.
 
 ## Problem and audience
